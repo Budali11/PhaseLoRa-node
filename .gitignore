@@ -1,0 +1,5 @@
+.vscode/
+*.o
+mbed/tools/
+mbed/features/
+mbed/TESTS/
